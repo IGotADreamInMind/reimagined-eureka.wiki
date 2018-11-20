@@ -1,1 +1,1 @@
-`1. ````> ### `Welcome to the reimagined-eureka wiki!`
+```1. ````> ### `Welcome to the reimagined-eureka wiki!`
